@@ -41,18 +41,26 @@ Your task is to containerize this existing application using Docker. You need to
 - To build the docker image run the command:
 
 ```bash
-
+    docker build -t my-node-app .
 ```
 
 - To run your docker container in port 3000 run the command:
 
 ```bash
-
+    docker run -d -p 3000:3000 --name my-node-app-container my-node-app
 ```
 
 ## Reflection Question
-**Answer the following question in the space below**: How does containerization with Docker differ from using virtual machines, and why might a development team choose Docker containers over VMs for deploying applications like the one you just containerized?
+**Answer the following question in the space below**: 
+How does containerization with Docker differ from using virtual machines?
+------------------------------------------------------------------------------
+Docker containerization differs from using virtual machines because containers share the host operating system rather than requiring separate operating systems for each application. Virtual machines use more resources and take longer to start. Docker containers are lighter and use fewer resources. 
 
+------------------------------------------------------------------------------
+
+Why might a development team choose Docker containers over VMs for deploying applications like the one you just containerized?
+------------------------------------------------------------------------------
+A development team might choose Docker containers over VMS for deploying applications like the one I just containerized because of the reasons I listed above. They are lightweight, use fewer resources, and start much quicker. Docker also packages an application with its dependencies which allows it to run consistently across different computers without needing to install things separately. Deployment using a Docker is easier and helps prevent compatability issues.
 
 
 ## Application Requirements for Docker
